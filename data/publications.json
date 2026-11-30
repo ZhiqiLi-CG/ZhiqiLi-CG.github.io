@@ -1,5 +1,54 @@
 [
   {
+    "name": "R-OPSD: Realizable On-Policy Self-Distillation for Diffusion Models",
+    "ref": "https://r-opsd.github.io/",
+    "conference": "arxiv",
+    "author": [
+      {
+        "name": "Cheng Wan*"
+      },
+      {
+        "name": "Xiaoyan Cong*"
+      },
+      {
+        "name": "Zhiqi Li*"
+      },
+      {
+        "name": "Zhexiao Xiong"
+      },
+      {
+        "name": "Yiyang Fan"
+      },
+      {
+        "name": "Ajinkya Kale"
+      },
+      {
+        "name": "Qingyu Zhao"
+      },
+      {
+        "name": "Huijuan Huang"
+      }
+    ],
+    "description": "Reward fine-tuning for diffusion models that keeps the reward and hacks fewer images: price each step by its divergence from the base model instead of a Euclidean ball.",
+    "cofirst": true,
+    "tags": {
+      "authorship": [
+        "first_author"
+      ],
+      "area": [
+        "Diffusion_Flow_Matching"
+      ],
+      "venue": [
+        "arxiv"
+      ]
+    },
+    "img": "publication_images/r_opsd.png",
+    "imageFit": "contain",
+    "links": {
+      "project": "https://r-opsd.github.io/"
+    }
+  },
+  {
     "name": "dKV Forcing: Separating Generation and Memory Representations through a Differentiable KV Cache",
     "ref": "https://arxiv.org/html/2611.01648v2",
     "conference": "arxiv",
