@@ -268,7 +268,7 @@
   },
   {
     "name": "A Long-Short Flow-Map Perspective for Drifting Models",
-    "ref": "",
+    "ref": "https://arxiv.org/abs/2602.20463",
     "conference": "arxiv",
     "author": [
       {
@@ -291,11 +291,14 @@
         "arxiv"
       ]
     },
-    "img": "publication_images/long_short_flow_map.png"
+    "img": "publication_images/long_short_flow_map.png",
+    "links": {
+      "paper": "https://arxiv.org/abs/2602.20463"
+    }
   },
   {
     "name": "A Few-Step Generative Model on Cumulative Flow Maps",
-    "ref": "A Few-Step Generative Model on Cumulative Flow Maps",
+    "ref": "https://arxiv.org/abs/2605.03623",
     "conference": "SIGGRAPH 2026(Journal, Video Trailer)",
     "author": [
       {
@@ -325,7 +328,10 @@
         "SIGGRAPH_TOG"
       ]
     },
-    "img": "publication_images/cumulative_flow_map.png"
+    "img": "publication_images/cumulative_flow_map.png",
+    "links": {
+      "paper": "https://arxiv.org/abs/2605.03623"
+    }
   },
   {
     "name": "Trajectory Consistency for One-Step Generation on Euler Mean Flows",
@@ -553,6 +559,8 @@
     },
     "img": "publication_images/adjoint_li_2025.jpg",
     "links": {
+      "paper": "https://arxiv.org/abs/2511.01259",
+      "code": "https://github.com/pearseven/differentiable-flowmap",
       "project": "https://pearseven.github.io/DiffFMProject"
     }
   },
@@ -639,6 +647,7 @@
     },
     "img": "publication_images/pfm_compressible.png",
     "links": {
+      "paper": "https://dl.acm.org/doi/10.1145/3731192",
       "code": "https://github.com/CDWJ/compressible-fm",
       "project": "https://cdwj.github.io/projects/compressible-flowmap-project-page/index.html"
     }
@@ -682,6 +691,7 @@
     },
     "img": "publication_images/pfm_edge.png",
     "links": {
+      "paper": "https://dl.acm.org/doi/10.1145/3731193",
       "code": "https://github.com/pfm-gatech/EDGE-Flow-Maps",
       "project": "https://pearseven.github.io/EDGEProject/"
     }
@@ -725,6 +735,7 @@
     },
     "img": "publication_images/pfm_clebsch.png",
     "links": {
+      "paper": "https://dl.acm.org/doi/10.1145/3731194",
       "project": "https://pearseven.github.io/PFMClebschProject/"
     }
   },
@@ -770,6 +781,7 @@
     },
     "img": "publication_images/pfm_leapfrog.png",
     "links": {
+      "paper": "https://dl.acm.org/doi/10.1145/3731180",
       "code": "https://github.com/yuchen-sun-cg/lfm",
       "project": "https://yuchen-sun-cg.github.io/projects/lfm/"
     }
@@ -819,6 +831,7 @@
     },
     "img": "publication_images/vpfm.png",
     "links": {
+      "paper": "https://arxiv.org/abs/2505.21946",
       "code": "https://github.com/pfm-gatech/VPFM",
       "project": "https://vpfm.sinanw.com/"
     }
@@ -859,6 +872,7 @@
     },
     "img": "publication_images/pfm_laden.jpg",
     "links": {
+      "paper": "https://arxiv.org/abs/2409.06246",
       "project": "https://pearseven.github.io/LadenFlowProject/"
     }
   },
@@ -901,6 +915,7 @@
     },
     "img": "publication_images/pfm_sfi2.png",
     "links": {
+      "paper": "https://arxiv.org/abs/2409.09225",
       "code": "https://github.com/CDWJ/pfm-sfi",
       "project": "https://cdwj.github.io/projects/pfm-sfi-project-page/index.html"
     }
@@ -946,6 +961,7 @@
     },
     "img": "publication_images/lag_covector.jpg",
     "links": {
+      "paper": "https://arxiv.org/abs/2405.09801",
       "project": "https://zhiqili-cg.github.io/CovectorFluidFreeSurface/"
     }
   },
