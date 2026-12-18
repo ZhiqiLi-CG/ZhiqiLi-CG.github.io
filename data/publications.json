@@ -413,7 +413,7 @@
   },
   {
     "name": "An Impulse-formed Navier-Stokes Solver based on Long-range Particle Flow Maps",
-    "ref": "",
+    "ref": "https://arxiv.org/abs/2602.00499",
     "conference": "Under review - Journal of Computational Physics",
     "author": [
       {
@@ -448,7 +448,10 @@
         "arxiv"
       ]
     },
-    "img": "publication_images/pfm_jcp.png"
+    "img": "publication_images/pfm_jcp.png",
+    "links": {
+      "paper": "https://arxiv.org/abs/2602.00499"
+    }
   },
   {
     "name": "Improving Model Fusion by Training-time Neuron Alignment with Fixed Neuron Anchors",
