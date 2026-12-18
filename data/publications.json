@@ -45,6 +45,7 @@
     "img": "publication_images/r_opsd.png",
     "imageFit": "contain",
     "links": {
+      "paper": "https://arxiv.org/abs/2612.09044",
       "project": "https://r-opsd.github.io/"
     }
   },
