@@ -639,6 +639,7 @@
     },
     "img": "publication_images/pfm_compressible.png",
     "links": {
+      "code": "https://github.com/CDWJ/compressible-fm",
       "project": "https://cdwj.github.io/projects/compressible-flowmap-project-page/index.html"
     }
   },
