@@ -235,7 +235,7 @@
   },
   {
     "name": "Physics-Informed One-Step Generation on Long-Short Flow Maps",
-    "ref": "",
+    "ref": "https://arxiv.org/abs/2611.01651",
     "conference": "arxiv",
     "author": [
       {
@@ -264,7 +264,10 @@
         "arxiv"
       ]
     },
-    "img": "publication_images/physics_informed_one_step.png"
+    "img": "publication_images/physics_informed_one_step.png",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.01651"
+    }
   },
   {
     "name": "A Long-Short Flow-Map Perspective for Drifting Models",
