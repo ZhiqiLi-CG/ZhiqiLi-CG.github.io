@@ -337,7 +337,8 @@
     },
     "img": "publication_images/cumulative_flow_map.png",
     "links": {
-      "paper": "https://arxiv.org/abs/2605.03623"
+      "paper": "https://arxiv.org/abs/2605.03623",
+      "code": "https://github.com/ZhiqiLi-CG/Cumulative_Flow_Map"
     }
   },
   {
@@ -376,7 +377,8 @@
     },
     "img": "publication_images/trajectory_consistency.png",
     "links": {
-      "paper": "https://www.arxiv.org/abs/2602.02571"
+      "paper": "https://www.arxiv.org/abs/2602.02571",
+      "code": "https://github.com/ZhiqiLi-CG/Euler_Mean_Flow"
     }
   },
   {
@@ -412,7 +414,8 @@
     },
     "img": "publication_images/meanflow.png",
     "links": {
-      "paper": "https://arxiv.org/pdf/2511.12898"
+      "paper": "https://arxiv.org/pdf/2511.12898",
+      "code": "https://github.com/ZhiqiLi-CG/Functional_Mean_Flow"
     }
   },
   {
@@ -571,7 +574,8 @@
     "links": {
       "paper": "https://arxiv.org/abs/2511.01259",
       "code": "https://github.com/pearseven/differentiable-flowmap",
-      "project": "https://pearseven.github.io/DiffFMProject"
+      "project": "https://pearseven.github.io/DiffFMProject",
+      "video": "https://www.youtube.com/watch?v=C1RrUa53uxU"
     }
   },
   {
@@ -659,7 +663,8 @@
     "links": {
       "paper": "https://dl.acm.org/doi/10.1145/3731192",
       "code": "https://github.com/CDWJ/compressible-fm",
-      "project": "https://cdwj.github.io/projects/compressible-flowmap-project-page/index.html"
+      "project": "https://cdwj.github.io/projects/compressible-flowmap-project-page/index.html",
+      "video": "https://www.youtube.com/watch?v=vb8ZIhlgvDE"
     }
   },
   {
@@ -703,7 +708,8 @@
     "links": {
       "paper": "https://dl.acm.org/doi/10.1145/3731193",
       "code": "https://github.com/pfm-gatech/EDGE-Flow-Maps",
-      "project": "https://pearseven.github.io/EDGEProject/"
+      "project": "https://pearseven.github.io/EDGEProject/",
+      "video": "https://www.youtube.com/watch?v=IH4WWuEFoqA"
     }
   },
   {
@@ -746,7 +752,9 @@
     "img": "publication_images/pfm_clebsch.png",
     "links": {
       "paper": "https://dl.acm.org/doi/10.1145/3731194",
-      "project": "https://pearseven.github.io/PFMClebschProject/"
+      "project": "https://pearseven.github.io/PFMClebschProject/",
+      "code": "https://github.com/ZhiqiLi-CG/PFM_Clebsch",
+      "video": "https://www.youtube.com/watch?v=U0iTO8tfRK0"
     }
   },
   {
@@ -793,7 +801,8 @@
     "links": {
       "paper": "https://dl.acm.org/doi/10.1145/3731180",
       "code": "https://github.com/yuchen-sun-cg/lfm",
-      "project": "https://yuchen-sun-cg.github.io/projects/lfm/"
+      "project": "https://yuchen-sun-cg.github.io/projects/lfm/",
+      "video": "https://www.youtube.com/watch?v=-LK3ZDMByCE"
     }
   },
   {
@@ -843,7 +852,8 @@
     "links": {
       "paper": "https://arxiv.org/abs/2505.21946",
       "code": "https://github.com/pfm-gatech/VPFM",
-      "project": "https://vpfm.sinanw.com/"
+      "project": "https://vpfm.sinanw.com/",
+      "video": "https://www.youtube.com/watch?v=8DukQvmr2EI"
     }
   },
   {
@@ -883,7 +893,8 @@
     "img": "publication_images/pfm_laden.jpg",
     "links": {
       "paper": "https://arxiv.org/abs/2409.06246",
-      "project": "https://pearseven.github.io/LadenFlowProject/"
+      "project": "https://pearseven.github.io/LadenFlowProject/",
+      "video": "https://www.youtube.com/watch?v=JzozR1t-sIE"
     }
   },
   {
@@ -927,7 +938,8 @@
     "links": {
       "paper": "https://arxiv.org/abs/2409.09225",
       "code": "https://github.com/CDWJ/pfm-sfi",
-      "project": "https://cdwj.github.io/projects/pfm-sfi-project-page/index.html"
+      "project": "https://cdwj.github.io/projects/pfm-sfi-project-page/index.html",
+      "video": "https://www.youtube.com/watch?v=nUJe4QIhoB8"
     }
   },
   {
@@ -972,7 +984,8 @@
     "img": "publication_images/lag_covector.jpg",
     "links": {
       "paper": "https://arxiv.org/abs/2405.09801",
-      "project": "https://zhiqili-cg.github.io/CovectorFluidFreeSurface/"
+      "project": "https://zhiqili-cg.github.io/CovectorFluidFreeSurface/",
+      "video": "https://www.youtube.com/watch?v=MCa_CwekSAM"
     }
   },
   {
