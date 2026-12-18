@@ -897,6 +897,7 @@
     },
     "img": "publication_images/pfm_sfi2.png",
     "links": {
+      "code": "https://github.com/CDWJ/pfm-sfi",
       "project": "https://cdwj.github.io/projects/pfm-sfi-project-page/index.html"
     }
   },
