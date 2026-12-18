@@ -157,17 +157,23 @@
     "conference": "arxiv",
     "author": [
       {
-        "name": "Zhiqi Li"
+        "name": "Zhiqi Li*"
       },
       {
-        "name": "Wen Zhang"
+        "name": "Yuchen Zhu*"
+      },
+      {
+        "name": "Wen Zhang*"
+      },
+      {
+        "name": "Molei Tao"
       },
       {
         "name": "Bo Zhu"
       }
     ],
     "description": "Make flow maps (MeanFlow, Consistency Model, etc) stochastic for RL post training, like GRPO",
-    "cofirst": false,
+    "cofirst": true,
     "tags": {
       "authorship": [
         "first_author"
