@@ -681,6 +681,7 @@
     },
     "img": "publication_images/pfm_edge.png",
     "links": {
+      "code": "https://github.com/pfm-gatech/EDGE-Flow-Maps",
       "project": "https://pearseven.github.io/EDGEProject/"
     }
   },
