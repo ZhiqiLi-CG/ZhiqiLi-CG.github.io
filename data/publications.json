@@ -990,6 +990,7 @@
     "img": "publication_images/lag_covector.jpg",
     "links": {
       "paper": "https://arxiv.org/abs/2405.09801",
+      "code": "https://github.com/ZhiqiLi-CG/LagrangiaCovector",
       "project": "https://zhiqili-cg.github.io/CovectorFluidFreeSurface/",
       "video": "https://www.youtube.com/watch?v=MCa_CwekSAM"
     }
