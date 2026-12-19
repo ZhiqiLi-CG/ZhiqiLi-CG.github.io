@@ -154,7 +154,7 @@
   {
     "name": "Flow-Map GRPO: Reinforcement Learning for Few-Step Flow-Map Generators via Anchored Stochastic Composition",
     "ref": "https://arxiv.org/abs/2607.00535",
-    "conference": "arxiv",
+    "conference": "ICLR 2027",
     "author": [
       {
         "name": "Zhiqi Li*"
@@ -182,7 +182,7 @@
         "Diffusion_Flow_Matching"
       ],
       "venue": [
-        "arxiv"
+        "ICLR"
       ]
     },
     "img": "publication_images/flowmap_grpo.png",
@@ -246,7 +246,7 @@
   {
     "name": "Physics-Informed One-Step Generation on Long-Short Flow Maps",
     "ref": "https://arxiv.org/abs/2611.01651",
-    "conference": "arxiv",
+    "conference": "ICLR 2027",
     "author": [
       {
         "name": "Zhiqi Li"
@@ -271,7 +271,7 @@
         "Diffusion_Flow_Matching"
       ],
       "venue": [
-        "arxiv"
+        "ICLR"
       ]
     },
     "img": "publication_images/physics_informed_one_step.png",
