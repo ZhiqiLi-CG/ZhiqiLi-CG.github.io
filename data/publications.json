@@ -622,7 +622,8 @@
     },
     "img": "publication_images/improving_li_2025_b.jpg",
     "links": {
-      "paper": "https://dl.acm.org/doi/10.1145/3711896.3737037"
+      "paper": "https://dl.acm.org/doi/10.1145/3711896.3737037",
+      "code": "https://github.com/ZexiLee/fedgucci"
     }
   },
   {
@@ -1043,7 +1044,8 @@
     },
     "img": "publication_images/wan_swift_2023.jpg",
     "links": {
-      "paper": "https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf"
+      "paper": "https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf",
+      "code": "https://github.com/hongyuanyu/SPAN"
     }
   },
   {
