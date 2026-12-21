@@ -503,7 +503,8 @@
     },
     "img": "publication_images/improving_li_2025.jpg",
     "links": {
-      "paper": "https://ieeexplore.ieee.org/document/11214255"
+      "paper": "https://ieeexplore.ieee.org/document/11214255",
+      "code": "https://github.com/ZexiLee/fedgucci"
     }
   },
   {
