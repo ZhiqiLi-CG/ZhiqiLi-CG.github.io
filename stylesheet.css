@@ -186,3 +186,24 @@ span.highlight {
 .publinks { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 6px; }
 .publinks a { display: inline-block; padding: 2px 10px; font-size: 13px; line-height: 18px; border: 1px solid #1772d0; border-radius: 12px; color: #1772d0; text-decoration: none; }
 .publinks a:hover { background: #1772d0; color: #fff; }
+
+.flowmap-banner {
+  margin: 14px 0 4px 0;
+}
+.flowmap-banner video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+}
+.flowmap-banner-caption {
+  display: flex;
+  margin-top: 6px;
+  font-size: 13px;
+  color: #666;
+}
+.flowmap-banner-caption span {
+  flex: 1;
+  text-align: center;
+}
