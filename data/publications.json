@@ -345,7 +345,8 @@
     "img": "publication_images/cumulative_flow_map.png",
     "links": {
       "paper": "https://arxiv.org/abs/2605.03623",
-      "code": "https://github.com/ZhiqiLi-CG/Cumulative_Flow_Map"
+      "code": "https://github.com/ZhiqiLi-CG/Cumulative_Flow_Map",
+      "project": "https://zhiqili-cg.github.io/CFM_project/"
     }
   },
   {
@@ -385,7 +386,8 @@
     "img": "publication_images/trajectory_consistency.png",
     "links": {
       "paper": "https://www.arxiv.org/abs/2602.02571",
-      "code": "https://github.com/ZhiqiLi-CG/Euler_Mean_Flow"
+      "code": "https://github.com/ZhiqiLi-CG/Euler_Mean_Flow",
+      "project": "https://zhiqili-cg.github.io/EulerMeanFlow_project/"
     }
   },
   {
@@ -422,7 +424,8 @@
     "img": "publication_images/meanflow.png",
     "links": {
       "paper": "https://arxiv.org/pdf/2511.12898",
-      "code": "https://github.com/ZhiqiLi-CG/Functional_Mean_Flow"
+      "code": "https://github.com/ZhiqiLi-CG/Functional_Mean_Flow",
+      "project": "https://zhiqili-cg.github.io/FMF_project/"
     }
   },
   {
