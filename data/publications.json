@@ -467,7 +467,8 @@
     },
     "img": "publication_images/pfm_jcp.png",
     "links": {
-      "paper": "https://arxiv.org/abs/2602.00499"
+      "paper": "https://arxiv.org/abs/2602.00499",
+      "code": "https://github.com/pfm-gatech"
     }
   },
   {
