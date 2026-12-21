@@ -306,7 +306,8 @@
     },
     "img": "publication_images/long_short_flow_map.png",
     "links": {
-      "paper": "https://arxiv.org/abs/2602.20463"
+      "paper": "https://arxiv.org/abs/2602.20463",
+      "code": "https://github.com/ZhiqiLi-CG/Long-Short-Flow-Map"
     }
   },
   {
