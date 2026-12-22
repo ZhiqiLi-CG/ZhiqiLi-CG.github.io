@@ -1152,48 +1152,5 @@
     "links": {
       "paper": "https://proceedings.mlr.press/v162/zhang22p.html"
     }
-  },
-  {
-    "name": "Unveiling Linear Mode Connectivity of Re-basin from Neuron Distribution Perspective.",
-    "ref": "https://openreview.net/forum?id=RzOm9oOSzm&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2024%2FConference%2FAuthors%23your-submissions)",
-    "conference": "preprint",
-    "author": [
-      {
-        "name": "Zhiqi Li*"
-      },
-      {
-        "ref": "https://zexilee.github.io/about-zexili/",
-        "name": "Zexi Li*"
-      },
-      {
-        "name": "Mian Wu*",
-        "ref": "https://www.linkedin.com/in/mian-wu-65264024b/"
-      },
-      {
-        "name": "Cheng Wan*",
-        "ref": "https://jornywan.github.io/"
-      },
-      {
-        "ref": "https://wuchaozju.github.io/",
-        "name": "Chao Wu"
-      }
-    ],
-    "description": "A neuron-distribution theory of re-basining that explains when and why permutation alignment improves linear mode connectivity—and guides better neuron alignment across methods like OTFusion and FedMA.",
-    "cofirst": true,
-    "tags": {
-      "authorship": [
-        "first_author"
-      ],
-      "area": [
-        "deep_learning"
-      ],
-      "venue": [
-        "arxiv"
-      ]
-    },
-    "img": "publication_images/federated_li_2023.jpg",
-    "links": {
-      "paper": "https://openreview.net/forum?id=RzOm9oOSzm&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2024%2FConference%2FAuthors%23your-submissions)"
-    }
   }
 ]
